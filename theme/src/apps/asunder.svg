@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:cc="http://creativecommons.org/ns#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:svg="http://www.w3.org/2000/svg"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="128" height="128" version="1.1">
+    <title>Asunder CD Ripper icon</title>
+    <desc>This is shape (source) for Clarity vector icon theme for gtk</desc>
+    <metadata>
+        <rdf:RDF>
+            <cc:Work rdf:about="">
+                <dc:title>Asunder CD Ripper icon</dc:title>
+                <dc:description>This is shape (source) for Clarity vector icon theme for gtk</dc:description>
+                <dc:creator>
+                    <cc:Agent>
+                        <dc:title>Jakub Jankiewicz</dc:title>
+                    </cc:Agent>
+                </dc:creator>
+                <dc:rights>
+                    <cc:Agent>
+                        <dc:title>Jakub Jankiewicz</dc:title>
+                    </cc:Agent>
+                </dc:rights>
+                <dc:date>2010</dc:date>
+                <dc:format>image/svg+xml</dc:format>
+                <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+                <cc:license rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/" />
+             </cc:Work>
+        </rdf:RDF>
+    </metadata>
+    <path d="M 71.015625 13.474609 L 74.335938 25.865234 L 67.412109 34.826172 L 75.558594 41.75 L 66.435547 54.345703 C 70.758009 55.430458 73.953125 59.33784 73.953125 64 C 73.953125 69.50281 69.50281 73.953125 64 73.953125 C 58.49719 73.953125 54.046875 69.50281 54.046875 64 C 54.046875 58.62508 58.291858 54.254932 63.617188 54.054688 L 65.375 43.378906 L 53.765625 34.623047 L 60.283203 26.679688 L 53.466797 14.085938 C 30.351416 18.938697 12.996094 39.441576 12.996094 64 C 12.996094 92.169149 35.830851 115.00391 64 115.00391 C 92.169149 115.00391 115.00391 92.169149 115.00391 64 C 115.00391 38.210714 95.865259 16.892559 71.015625 13.474609 z" style="fill:#aaaaaa"/>
+</svg>
