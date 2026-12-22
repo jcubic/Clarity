@@ -45,35 +45,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Build
-        run: |
-          make -C web ci
-
-      - name: Run migrations
-        run: make -C web migrate
-        background: true
-        env:
-          DB_HOST: ${{ secrets.DB_HOST }}
-          DB_PORT: ${{ secrets.DB_PORT }}
-          DB_NAME: ${{ secrets.DB_NAME }}
-          DB_USERNAME: ${{ secrets.DB_USERNAME }}
-          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
-
-      - name: Setup Wasmer
-        uses: wasmerio/setup-wasmer@6c5d5cfde33555ebd3e0172ba547497890c4b1c0
-
-      - name: Deploy to Wasmer Edge
-        run: wasmer deploy --dir web --non-interactive --no-wait --build-remote --token "$WASMER_TOKEN"
-        env:
-          WASMER_TOKEN: ${{ secrets.WASMER_TOKEN }}
-
-  deploy-mydevil:
-    if: github.event_name == 'push'
-    runs-on: ubuntu-latest
-    needs: [check]
-    steps:
-      - uses: actions/checkout@v7
-
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
