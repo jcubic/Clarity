@@ -23,6 +23,7 @@ All notable changes to the Clarity Icon Theme are documented in this file.
 * update Fedora logo
 * add PulseAudio Control icon
 * add mount-point locations symlink
+* add Nault (Nano wallet) icon
 * add missing microphone low sensitivity
 * add Quake and Asunder icons
 
